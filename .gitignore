@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+frontend/node_modules/
+frontend/dist/
+database/*.db
+uploaded_videos/*.mp4
+uploaded_videos/*.avi
+uploaded_videos/*.mov
+uploaded_videos/*.mkv
+uploaded_videos/*.webm
+evidence/frames/*.jpg
+evidence/plates/*.jpg
+ai_models/pretrained/*.pt
+ai_models/custom/*.pt
+ai_models/easyocr/*.pth

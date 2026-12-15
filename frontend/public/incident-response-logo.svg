@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">AI-Based Road Incident Response System</title>
+  <desc id="desc">RGB emergency badge with a shield, camera, road marker and response lights.</desc>
+  <defs>
+    <linearGradient id="rgb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2020" />
+      <stop offset=".48" stop-color="#1976ff" />
+      <stop offset="1" stop-color="#2bdc54" />
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#173f78" />
+      <stop offset="1" stop-color="#071426" />
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <circle cx="80" cy="80" r="75" fill="#06101f" stroke="url(#rgb)" stroke-width="6" />
+  <circle cx="80" cy="80" r="66" fill="#0a192c" stroke="#dce9ff" stroke-opacity=".75" stroke-width="2" />
+  <path d="M80 20 123 33v40c0 29-18 50-43 64C55 123 37 102 37 73V33Z" fill="url(#shield)" stroke="#e9f3ff" stroke-width="4" />
+  <path d="M54 47h52v27H54z" rx="8" fill="#eaf4ff" />
+  <rect x="64" y="53" width="32" height="15" rx="7.5" fill="#102746" />
+  <circle cx="80" cy="60.5" r="5.5" fill="#168cff" stroke="#c9f3ff" stroke-width="2" filter="url(#glow)" />
+  <path d="m80 76 16 15-16 21-16-21Z" fill="#f21f2c" stroke="#fff" stroke-width="3" />
+  <circle cx="80" cy="91" r="4" fill="#fff" />
+  <path d="M48 121 69 108l-7 36H31Zm64 0-21-13 7 36h31Z" fill="#f8fbff" stroke="#8ec8ff" stroke-width="2" />
+  <path d="M80 115v5m0 5v4" stroke="#1e293b" stroke-width="3" stroke-linecap="round" />
+  <path d="M69 19h22l4 10H65Z" fill="#ff3030" stroke="#fff" stroke-width="2" />
+  <path d="M73 13h14v6H73Z" fill="#f9fbff" />
+  <path d="M23 80c0-10 8-18 18-18m96 18c0-10-8-18-18-18" fill="none" stroke="url(#rgb)" stroke-width="4" stroke-linecap="round" />
+  <circle cx="31" cy="109" r="9" fill="#101a2a" stroke="#ff532f" stroke-width="3" />
+  <path d="M31 103c-3 5-4 7-4 9a4 4 0 0 0 8 0c0-2-1-4-4-9Z" fill="#ffb52e" />
+  <circle cx="129" cy="109" r="9" fill="#101a2a" stroke="#22d3ee" stroke-width="3" />
+  <path d="M129 104v7m0 3v.5" stroke="#f5fbff" stroke-width="2.5" stroke-linecap="round" />
+</svg>

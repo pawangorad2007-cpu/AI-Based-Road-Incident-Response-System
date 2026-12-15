@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "C:\\Users\\PAWAN\\OneDrive\\Desktop\\AI-Based Road Incident Response System\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "c7031e3276277b797e7039378b2e1376afccf13a3615214251fa78e44e7caaf1",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}
